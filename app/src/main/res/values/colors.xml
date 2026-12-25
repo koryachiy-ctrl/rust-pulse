@@ -1,0 +1,14 @@
+<resources>
+    <color name="bg_dark">#0F1117</color>
+    <color name="card_bg">#181B24</color>
+    <color name="input_bg">#11141C</color>
+    <color name="stroke_color">#2A3042</color>
+    <color name="accent">#F97316</color>
+    <color name="accent_dark">#EA580C</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="status_weak">#EF4444</color>
+    <color name="status_medium">#F59E0B</color>
+    <color name="status_good">#10B981</color>
+    <color name="status_strong">#06B6D4</color>
+</resources>
